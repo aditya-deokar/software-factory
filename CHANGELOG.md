@@ -18,6 +18,13 @@ factory section current on upgrade. Nothing was renamed or removed.
 - Ledger beat `aim` (rung, types, goal, target, judge, follow-ups) and touches
   on it. Config switch `beats.aim`. Routing rules `aim-small` (balanced) and
   `aim` (frontier).
+- `rabbitmq-engineering` 1.0: project-aware RabbitMQ architecture,
+  implementation, audit, and testing. Discovers the existing architecture,
+  decides whether messaging earns its cost, records ten design answers, and
+  proves failure paths against a real broker. Twelve references (exchanges,
+  queues, reliability, retry and DLQ, delays, performance, Node.js, outbox
+  and saga, decisions, testing, production), checked against RabbitMQ 4.4.
+  Owns the new `unsafe-messaging` friction key.
 
 ### Changed
 

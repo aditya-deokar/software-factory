@@ -14,6 +14,7 @@ rules. Skills: `npx skills add aditya-deokar/software-factory`.
 | Ambiguous or cross-cutting work | `spec-writing` |
 | Before the first edit | `worktree-isolation` |
 | Writing the code | `service-layer` |
+| Queues, async messaging, or RabbitMQ | `rabbitmq-engineering` |
 | Proving it works | `test-evidence`, then `visual-diff` for UI |
 | Opening and reviewing the PR | `code-review-loop`, `local-code-review` (local Pi / zero-cost), or `code-review-loop-large` |
 | After merge | `release-monitoring` |

@@ -9,14 +9,14 @@ Nineteen skills that take work from a new issue to a monitored merge with eviden
 <p align="center">
   <a href="https://www.npmjs.com/package/@software-factory/skills"><img src="https://img.shields.io/npm/v/@software-factory/skills?style=flat-square&color=black" alt="npm version" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT" /></a>
-  <a href="skills/"><img src="https://img.shields.io/badge/skills.sh-20%20skills-black?style=flat-square&logo=gnubash&logoColor=white" alt="20 skills" /></a>
+  <a href="skills/"><img src="https://img.shields.io/badge/skills.sh-21%20skills-black?style=flat-square&logo=gnubash&logoColor=white" alt="21 skills" /></a>
   <a href="AGENTS.md"><img src="https://img.shields.io/badge/workflow-AGENTS.md-22c55e?style=flat-square" alt="Workflow: AGENTS.md" /></a>
   <a href="https://github.com/vercel-labs/skills#supported-agents"><img src="https://img.shields.io/badge/agents-80%2B%20supported-6366f1?style=flat-square" alt="Supported Agents" /></a>
 </p>
 
 <p align="center">
   <a href="#the-factory">The factory</a> &bull;
-  <a href="#all-nineteen-skills">All nineteen skills</a> &bull;
+  <a href="#all-twenty-one-skills">All twenty-one skills</a> &bull;
   <a href="#install">Install</a> &bull;
   <a href="#why-this-exists">Why this exists</a> &bull;
   <a href="#documentation">Documentation</a>
@@ -95,7 +95,7 @@ The outer loop runs on data in `.factory/`, committed to git:
 
 `prose-cleanup` runs across everything a person will read, at every beat.
 
-## All nineteen skills
+## All twenty-one skills
 
 ### Lifecycle
 
@@ -144,6 +144,15 @@ The outer loop runs on data in `.factory/`, committed to git:
   report. Headless environments fall back to scripted screenshots; changes with
   no visible surface still produce evidence as measured numbers and output
   pairs.
+
+### Domain
+
+- **[rabbitmq-engineering](skills/rabbitmq-engineering/SKILL.md)** - RabbitMQ
+  judgement, not just the API. Maps the existing architecture first, decides
+  whether async messaging earns its cost (and says so when it does not),
+  then designs exchanges, queues, contracts, acks, bounded retries, and
+  dead-lettering, and proves the failure paths against a real broker.
+  Twelve references, current to RabbitMQ 4.4, with Node.js examples.
 
 ### Shipping
 

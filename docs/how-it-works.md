@@ -2,7 +2,7 @@
 
 Complete technical explanation of this repo, as of v3. Companion to `video-script.md`, which is the spoken v2 version. This file is the reference version: what each part does, how parts connect, and where to look in code.
 
-Source of truth: `AGENTS.md` plus the nineteen skills under `skills/`. The design decisions behind v3 are in `docs/adr/0001-v3-factory.md`, and the plan it was built from is `docs/V3-PLAN.md`.
+Source of truth: `AGENTS.md` plus the twenty-one skills under `skills/`. The design decisions behind v3 are in `docs/adr/0001-v3-factory.md`, and the plan it was built from is `docs/V3-PLAN.md`.
 
 ---
 
@@ -24,6 +24,7 @@ skills/
   spec-writing/                    <- Beat 2: Spec (product + tech templates in references/)
   worktree-isolation/              <- Beat 3: Isolate
   service-layer/                   <- Beat 4: Build
+  rabbitmq-engineering/            <- Beat 4: Build, messaging (12 references)
   test-evidence/                   <- Beat 5: Prove (scripts/record.py)
   visual-diff/                     <- Beat 6a: Ship (before/after)
   code-review-loop/                <- Beat 6b: Ship (Greptile to 5/5)
