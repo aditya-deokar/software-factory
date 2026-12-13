@@ -30,6 +30,7 @@ Update this file whenever a skill is added or its provenance changes.
 | `factory-setup` | written for this repository (v3) | MIT | root `LICENSE` |
 | `ambition-engine` | written for this repository (v3.1), from ideas in Felix Rieseberg's article | MIT | root `LICENSE` |
 | `rabbitmq-engineering` | written for this repository (v3.1) | MIT | root `LICENSE` |
+| `backend-architecture` | written for this repository (v3.1) | MIT | root `LICENSE` |
 
 ## On the three rewritten skills
 

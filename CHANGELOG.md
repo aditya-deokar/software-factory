@@ -26,6 +26,16 @@ factory section current on upgrade. Nothing was renamed or removed.
   outbox and saga, decisions, testing, production), checked against
   RabbitMQ 4.4 and NestJS v12.
   Owns the new `unsafe-messaging` friction key.
+- `backend-architecture` 1.0: project-aware backend architecture design,
+  audit, and implementation. Maps the system from the code, assesses layers,
+  modules, dependency direction, DI, config, connectors, the data layer, and
+  error contracts, answers seven decision questions before any structural
+  change, and proves it with unchanged behaviour and dependency rules in CI.
+  Fourteen references (SOLID, layers and ports, repositories and transactions,
+  modular monolith, DI, distributed reliability, config and connectors,
+  observability, schema and indexing, errors and responses, fitness tests,
+  auditing, a decision guide with eight worked scenarios, production).
+  Owns the new `architecture-drift` friction key.
 
 ### Changed
 

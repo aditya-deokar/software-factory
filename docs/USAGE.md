@@ -53,7 +53,7 @@ immediately.
 
 ## Wire up the workflow
 
-Installing the skills gives your agent twenty-one capabilities it can reach for.
+Installing the skills gives your agent twenty-two capabilities it can reach for.
 `AGENTS.md` tells it when to reach for which, in what order, and `.factory/`
 gives the outer loop somewhere to keep its data. That second part is where the
 value is.
