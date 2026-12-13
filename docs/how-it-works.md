@@ -24,7 +24,7 @@ skills/
   spec-writing/                    <- Beat 2: Spec (product + tech templates in references/)
   worktree-isolation/              <- Beat 3: Isolate
   service-layer/                   <- Beat 4: Build
-  rabbitmq-engineering/            <- Beat 4: Build, messaging (12 references)
+  rabbitmq-engineering/            <- Beat 4: Build, messaging (13 references)
   test-evidence/                   <- Beat 5: Prove (scripts/record.py)
   visual-diff/                     <- Beat 6a: Ship (before/after)
   code-review-loop/                <- Beat 6b: Ship (Greptile to 5/5)

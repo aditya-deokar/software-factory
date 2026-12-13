@@ -21,9 +21,10 @@ factory section current on upgrade. Nothing was renamed or removed.
 - `rabbitmq-engineering` 1.0: project-aware RabbitMQ architecture,
   implementation, audit, and testing. Discovers the existing architecture,
   decides whether messaging earns its cost, records ten design answers, and
-  proves failure paths against a real broker. Twelve references (exchanges,
-  queues, reliability, retry and DLQ, delays, performance, Node.js, outbox
-  and saga, decisions, testing, production), checked against RabbitMQ 4.4.
+  proves failure paths against a real broker. Thirteen references (exchanges,
+  queues, reliability, retry and DLQ, delays, performance, Node.js, NestJS,
+  outbox and saga, decisions, testing, production), checked against
+  RabbitMQ 4.4 and NestJS v12.
   Owns the new `unsafe-messaging` friction key.
 
 ### Changed

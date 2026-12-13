@@ -14,7 +14,7 @@ second one.
 | `amqplib` | The low-level AMQP 0-9-1 API most code and examples use | No reconnect; you write it (below) |
 | `amqp-connection-manager` | Reconnect around amqplib; setup functions re-run on every connect | Buffers publishes in memory while disconnected; a crash loses them. Pair with an outbox for anything important. |
 | `rabbitmq-client` | Reconnect, confirmed publisher, consumer with concurrency, built in | Different API from amqplib examples |
-| `@golevelup/nestjs-rabbitmq` | NestJS decorators over amqp-connection-manager | Check its ack and error defaults match your rules |
+| NestJS (`@nestjs/microservices` RMQ transport, `@golevelup/nestjs-rabbitmq`) | Decorators and DI over amqp-connection-manager | Unsafe defaults (auto-ack, requeue forever); see `nestjs-implementation.md` |
 | RabbitMQ's AMQP 1.0 JavaScript client | AMQP 1.0, the core protocol from 4.0 | Newer, smaller ecosystem; check the package name and maturity before adopting |
 
 Use what the repo already uses. In a new integration, `amqplib` with the

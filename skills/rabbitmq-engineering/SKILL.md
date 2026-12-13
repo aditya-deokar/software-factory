@@ -6,7 +6,7 @@ description: >
   architecture first, decide whether async messaging earns its cost, then
   choose exchanges, queues, contracts, acks, retries, and dead-lettering, and
   prove them against a real broker. Use when a task mentions RabbitMQ, AMQP,
-  amqplib, exchanges, routing keys, DLX or DLQ, publisher confirms, prefetch,
+  amqplib, NestJS microservices or @golevelup/nestjs-rabbitmq, exchanges, routing keys, DLX or DLQ, publisher confirms, prefetch,
   poison messages, or duplicate deliveries; when asked to "make this async",
   "add a background worker", "go event-driven", add an outbox or saga; or
   when choosing between RabbitMQ, Kafka, Redis Streams, and BullMQ. Not for
@@ -14,7 +14,8 @@ description: >
 license: MIT
 compatibility: >
   Plain markdown, any harness. Examples target Node.js 18+ with amqplib and
-  RabbitMQ 4.x; the rules carry to any language and client. Proving a change
+  RabbitMQ 4.x, plus NestJS v12 variants; the rules carry to any language
+  and client. Proving a change
   needs Docker (or another reachable broker you are allowed to use) for
   integration tests. Audits of a live broker need management API or
   rabbitmqctl access, read-only unless the task says otherwise.
@@ -109,7 +110,8 @@ Read before proposing. Build a short map with file references:
 - Existing async machinery: queues, workers, cron, BullMQ, Kafka, Redis,
   SQS, a jobs table, any RabbitMQ code. Search for `amqplib`,
   `amqp-connection-manager`, `rabbitmq-client`, `assertQueue`, `x-dead-letter`,
-  `@nestjs/microservices`, `bullmq`, `kafkajs`.
+  `@nestjs/microservices`, `Transport.RMQ`, `@golevelup/nestjs-rabbitmq`,
+  `bullmq`, `kafkajs`.
 - Broker version and how it runs: `docker-compose*.yml`, Helm charts,
   definitions JSON, `rabbitmq.conf`, managed services (Amazon MQ, CloudAMQP).
 - Logging, metrics, tracing, and how tests run.
@@ -161,7 +163,10 @@ it calls a publisher port or receives a decoded, validated message. That is
 The reference implementation (connection with reconnect, confirm-channel
 publisher, typed envelope, consumer with ack, retry, and DLQ decisions,
 graceful shutdown) is in
-[nodejs-implementation.md](references/nodejs-implementation.md). Acks,
+[nodejs-implementation.md](references/nodejs-implementation.md). In a NestJS
+repo, also read [nestjs-implementation.md](references/nestjs-implementation.md):
+the built-in transport defaults to auto-ack and golevelup to requeue-forever,
+and both need overriding. Acks,
 confirms, and idempotency are in [reliability.md](references/reliability.md);
 delays in [delayed-messaging.md](references/delayed-messaging.md); prefetch
 and backpressure in [performance.md](references/performance.md).
@@ -220,6 +225,7 @@ image tag) before relying on anything here.
 | Delays and scheduling | [delayed-messaging.md](references/delayed-messaging.md) |
 | Prefetch, concurrency, backpressure, growth | [performance.md](references/performance.md) |
 | Writing Node.js code | [nodejs-implementation.md](references/nodejs-implementation.md) |
+| Writing NestJS code (built-in RMQ transport, golevelup, custom module) | [nestjs-implementation.md](references/nestjs-implementation.md) |
 | Outbox, saga, event styles, request-reply | [distributed-patterns.md](references/distributed-patterns.md) |
 | Whether to use RabbitMQ at all | [architecture-decisions.md](references/architecture-decisions.md) |
 | Tests and failure injection | [testing.md](references/testing.md) |

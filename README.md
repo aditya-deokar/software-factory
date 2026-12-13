@@ -152,7 +152,8 @@ The outer loop runs on data in `.factory/`, committed to git:
   whether async messaging earns its cost (and says so when it does not),
   then designs exchanges, queues, contracts, acks, bounded retries, and
   dead-lettering, and proves the failure paths against a real broker.
-  Twelve references, current to RabbitMQ 4.4, with Node.js examples.
+  Thirteen references, current to RabbitMQ 4.4, with Node.js and NestJS
+  examples.
 
 ### Shipping
 
