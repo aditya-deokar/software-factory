@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "2026-12-13-add-rabbitmq-engineering-skill-460b",
+  "title": "Add rabbitmq-engineering skill",
+  "branch": "agent/rabbitmq-engineering",
+  "task": {
+    "source": "chat",
+    "class": "feature",
+    "size": "medium"
+  },
+  "harness": "claude-code",
+  "model": {
+    "tier": "frontier",
+    "id": null,
+    "rule": null
+  },
+  "beats": {
+    "triage": {
+      "decision": "implement"
+    },
+    "aim": {
+      "rung": 2,
+      "rungs": 3,
+      "goal": "Agents make correct RabbitMQ decisions in unfamiliar repos, including saying no",
+      "judge": "Version claims traced to rabbitmq.com 4.4 docs; lint 0 errors; friction regex examples pass in tests",
+      "types": [
+        "depth"
+      ]
+    },
+    "prove": {
+      "before_captured": true,
+      "evidence": [
+        "test-suite"
+      ]
+    },
+    "ship": {
+      "pr": 6,
+      "review_rounds": 0
+    }
+  },
+  "memories": {
+    "used": [],
+    "written": []
+  },
+  "human_touches": [],
+  "cost": null,
+  "started_at": "2026-12-13T05:39:48Z",
+  "finished_at": "2026-12-13T05:52:20Z",
+  "outcome": "shipped"
+}

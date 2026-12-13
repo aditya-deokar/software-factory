@@ -198,5 +198,31 @@
         "the bandage icon is misaligned"
       ]
     }
+  },
+  {
+    "key": "unsafe-messaging",
+    "label": "Messaging code that loses, loops, or double-applies messages",
+    "owner": "rabbitmq-engineering",
+    "re": "\\b(ack(s|ed|ing)? (it |the message )?(before|too early)|(infinite|endless|hot) (retry|requeue|redelivery) loop|requeues? forever|retr(y|ies) forever|no (dead[- ]letter|dlq|dlx)\\b|(isn'?t|is not|aren'?t|are not|not) idempotent|(lose|lost|loses|drop|drops|dropped) (the )?messages? (on|when|if)|(no|without|missing) publisher confirms)\\b",
+    "added": "2026-12-13",
+    "examples": {
+      "match": [
+        "you ack the message before the DB commit",
+        "this nack will requeue forever",
+        "that's an infinite retry loop",
+        "there's no DLQ, failed messages just vanish",
+        "the consumer is not idempotent, a redelivery double charges",
+        "we'll lose messages when the broker restarts",
+        "publishing without publisher confirms is not safe here"
+      ],
+      "miss": [
+        "make the consumer idempotent",
+        "ack the message after the write commits",
+        "add a dead letter queue for billing",
+        "the retry loop in the HTTP client looks fine",
+        "I'll get back before lunch",
+        "is this endpoint idempotent?"
+      ]
+    }
   }
 ]
