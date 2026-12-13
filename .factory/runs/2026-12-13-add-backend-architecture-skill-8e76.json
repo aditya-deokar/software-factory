@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "2026-12-13-add-backend-architecture-skill-8e76",
+  "title": "Add backend-architecture skill",
+  "branch": "agent/backend-architecture",
+  "task": {
+    "source": "chat",
+    "class": "feature",
+    "size": "large"
+  },
+  "harness": "claude-code",
+  "model": {
+    "tier": "frontier",
+    "id": "claude-opus-5-5",
+    "rule": "large"
+  },
+  "beats": {
+    "triage": {
+      "decision": "implement"
+    },
+    "aim": {
+      "rung": 2,
+      "rungs": 3,
+      "goal": "Agents make backend architecture calls from evidence in the repo, including choosing not to add a pattern",
+      "judge": "Each of the 8 maturity scenarios from the request has a written expected decision traced to a rule in the skill; lint 0 errors, no description overlap warning with service-layer; friction regex examples pass in tests; npm test green",
+      "types": [
+        "depth"
+      ]
+    },
+    "prove": {
+      "before_captured": true,
+      "evidence": [
+        "test-suite",
+        "output-pair"
+      ]
+    },
+    "ship": {
+      "pr": 7,
+      "review_rounds": 0,
+      "final_score": "unavailable"
+    }
+  },
+  "memories": {
+    "used": [],
+    "written": []
+  },
+  "human_touches": [
+    {
+      "beat": "ship",
+      "kind": "clarification",
+      "ref": null,
+      "note": "Greptile plan ended (memory greptile-plan-ended); PR left for human review",
+      "at": "2026-12-13T06:39:58Z"
+    }
+  ],
+  "cost": null,
+  "started_at": "2026-12-13T06:24:58Z",
+  "finished_at": "2026-12-13T06:39:58Z",
+  "outcome": "shipped"
+}

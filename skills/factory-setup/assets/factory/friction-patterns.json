@@ -224,5 +224,34 @@
         "is this endpoint idempotent?"
       ]
     }
+  },
+  {
+    "key": "architecture-drift",
+    "label": "Code that breaks layer or module boundaries, or adds structure the problem does not need",
+    "owner": "backend-architecture",
+    "re": "\\b(business logic (in|inside|into) (the |a |your )?(controller|route|handler|router)s?|(controller|route handler|handler|router)s? (should(n'?t| not)|must not|mustn'?t) (talk|go|call|query|hit|access|touch)\\w* (to )?(the )?(db|database|prisma|orm|mongoose|repositor\\w*)|circular (dependenc(y|ies)|imports?)|over-?engineer(ed|ing)|(don'?t|do not|doesn'?t|does not) need (a |an |this |the )?(repository|repo layer|di container|container|abstraction|interface|microservices?)|(reach(es|ing)? into|import(s|ing)? from) (another|the other|other) modules?'?s? (internals|repositor\\w*|private)|(new|a) (db |database )?connection (per|on every|for every|for each) request|process\\.env (everywhere|all over|scattered))\\b",
+    "added": "2026-12-13",
+    "examples": {
+      "match": [
+        "don't put business logic in the controller",
+        "the controller shouldn't talk to the database directly",
+        "this is over-engineered for a CRUD app",
+        "we don't need a repository layer here",
+        "there's a circular dependency between orders and users",
+        "orders imports from the other module's internals",
+        "you're opening a new connection per request",
+        "stop reading process.env everywhere"
+      ],
+      "miss": [
+        "move the business logic into the service",
+        "add a repository for orders",
+        "the controller calls the service",
+        "we need a DI container for the plugin system",
+        "is there a dependency between these modules?",
+        "the connection pool is shared across requests",
+        "read config from process.env once at startup",
+        "I'll engineer a fix tomorrow"
+      ]
+    }
   }
 ]

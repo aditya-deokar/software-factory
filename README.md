@@ -4,19 +4,19 @@
 
 **A self-improving software factory for coding agents.**
 
-Nineteen skills that take work from a new issue to a monitored merge with evidence attached, aim each task higher than it was typed, plus an outer loop that measures every run, remembers what agents learn, and proposes its own skill fixes as reviewed PRs.
+Twenty-two skills that take work from a new issue to a monitored merge with evidence attached, aim each task higher than it was typed, plus an outer loop that measures every run, remembers what agents learn, and proposes its own skill fixes as reviewed PRs.
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@software-factory/skills"><img src="https://img.shields.io/npm/v/@software-factory/skills?style=flat-square&color=black" alt="npm version" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT" /></a>
-  <a href="skills/"><img src="https://img.shields.io/badge/skills.sh-21%20skills-black?style=flat-square&logo=gnubash&logoColor=white" alt="21 skills" /></a>
+  <a href="skills/"><img src="https://img.shields.io/badge/skills.sh-22%20skills-black?style=flat-square&logo=gnubash&logoColor=white" alt="22 skills" /></a>
   <a href="AGENTS.md"><img src="https://img.shields.io/badge/workflow-AGENTS.md-22c55e?style=flat-square" alt="Workflow: AGENTS.md" /></a>
   <a href="https://github.com/vercel-labs/skills#supported-agents"><img src="https://img.shields.io/badge/agents-80%2B%20supported-6366f1?style=flat-square" alt="Supported Agents" /></a>
 </p>
 
 <p align="center">
   <a href="#the-factory">The factory</a> &bull;
-  <a href="#all-twenty-one-skills">All twenty-one skills</a> &bull;
+  <a href="#all-twenty-two-skills">All twenty-two skills</a> &bull;
   <a href="#install">Install</a> &bull;
   <a href="#why-this-exists">Why this exists</a> &bull;
   <a href="#documentation">Documentation</a>
@@ -95,7 +95,7 @@ The outer loop runs on data in `.factory/`, committed to git:
 
 `prose-cleanup` runs across everything a person will read, at every beat.
 
-## All twenty-one skills
+## All twenty-two skills
 
 ### Lifecycle
 
@@ -146,6 +146,14 @@ The outer loop runs on data in `.factory/`, committed to git:
   pairs.
 
 ### Domain
+
+- **[backend-architecture](skills/backend-architecture/SKILL.md)** - Backend
+  structure decided from the code, not from a pattern catalogue. Maps how
+  requests, data, and dependencies actually flow, audits layers, modules, DI,
+  config, connectors, schemas, and error contracts with file-cited findings,
+  and adds structure only for a named problem (it will tell a small CRUD app
+  to skip repositories). Proves changes with unchanged behaviour plus
+  dependency-cruiser rules in CI. Fourteen references with TypeScript examples.
 
 - **[rabbitmq-engineering](skills/rabbitmq-engineering/SKILL.md)** - RabbitMQ
   judgement, not just the API. Maps the existing architecture first, decides
@@ -331,7 +339,7 @@ broken skill cannot reach npm.
 
 ## Licensing
 
-Sixteen skills are original work under the root MIT license, which also covers
+Eighteen skills are original work under the root MIT license, which also covers
 the packaging, `scripts/`, the hooks, and the docs. Four are vendored and keep their upstream
 licenses in their own folders: `code-review-loop` and `code-review-loop-large` (MIT, Greptile),
 `prose-cleanup` (MIT, Cursor), and `visual-diff` (PolyForm Shield 1.0.0, Vercel
