@@ -33,15 +33,28 @@
         "test-suite",
         "output-pair"
       ]
+    },
+    "ship": {
+      "pr": 7,
+      "review_rounds": 0,
+      "final_score": "unavailable"
     }
   },
   "memories": {
     "used": [],
     "written": []
   },
-  "human_touches": [],
+  "human_touches": [
+    {
+      "beat": "ship",
+      "kind": "clarification",
+      "ref": null,
+      "note": "Greptile plan ended (memory greptile-plan-ended); PR left for human review",
+      "at": "2026-12-13T06:39:58Z"
+    }
+  ],
   "cost": null,
   "started_at": "2026-12-13T06:24:58Z",
-  "finished_at": null,
-  "outcome": null
+  "finished_at": "2026-12-13T06:39:58Z",
+  "outcome": "shipped"
 }
