@@ -32,6 +32,10 @@
       "evidence": [
         "test-suite"
       ]
+    },
+    "ship": {
+      "pr": 6,
+      "review_rounds": 0
     }
   },
   "memories": {
@@ -41,6 +45,6 @@
   "human_touches": [],
   "cost": null,
   "started_at": "2026-12-13T05:39:48Z",
-  "finished_at": null,
-  "outcome": null
+  "finished_at": "2026-12-13T05:52:20Z",
+  "outcome": "shipped"
 }
