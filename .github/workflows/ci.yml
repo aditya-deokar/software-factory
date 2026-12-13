@@ -33,9 +33,11 @@ jobs:
         os: [ubuntu-latest, macos-latest, windows-latest]
     steps:
       - uses: actions/checkout@v4
+      # skills@1.10+ needs Node >= 22.20 (it imports glob from fs/promises),
+      # so this job runs the Node users need for the CLI, not the package floor.
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       # The skills CLI is what users actually run. If it cannot find the
       # skills, nothing else matters.
       - name: skills CLI finds every skill
